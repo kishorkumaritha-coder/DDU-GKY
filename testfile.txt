@@ -1,0 +1,7 @@
+RED ----- git add---staging area
+data---- git commit git repo
+git repo----git push----git hub
+
+
+git config --global user.name "Kishore Kumar"
+git config --global user.email "kishorkumaritha143@gmail.com"
